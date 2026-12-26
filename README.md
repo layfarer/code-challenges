@@ -1,1 +1,1 @@
-Mostly leetcode-like algorithms
+Solving Leetcode-style problems
